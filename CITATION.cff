@@ -4,7 +4,7 @@ title: "From Transactions to Concepts: Distilling LLM Rationales into Semantic F
 type: software
 version: 1.0.0
 license: MIT
-repository-code: "https://github.com/THunderCondOR/interpretable-feature-engineering-for-financial-transaction-classification"
+repository-code: "https://github.com/AIRI-Institute/interpretable-transactions"
 authors:
   - given-names: Mikhail
     family-names: Chaichuk
